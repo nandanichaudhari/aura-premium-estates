@@ -1,0 +1,6 @@
+{
+  "name": "Aura Premium Estates",
+  "description": "A premium, minimalist real-estate portal for luxury villas, modern apartments, commercial offices, and projects, complete with dynamic property search, mortgage calculator, property details, and an interactive lead-management admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
